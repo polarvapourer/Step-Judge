@@ -17,7 +17,7 @@ Python 3.12 or later, standard library only. No secrets or settings.
 
 ## Release build (Windows)
 
-Download `Step-Judge.exe` from the Releases page, or build it:
+Download the [Step-Judge.exe](https://github.com/polarvapourer/Step-Judge/releases/download/v1.0.0/Step-Judge.exe), see the [latest release](https://github.com/polarvapourer/Step-Judge/releases/latest), or build it:
 
     python -m venv .venv
     .venv\Scripts\python -m pip install pyinstaller==6.22.3
@@ -31,4 +31,4 @@ Glass, M., Shankar, S., Gaetano, R., Srinivas, K. and Katz, M. (2026). Counterfa
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See the [LICENSE](https://github.com/polarvapourer/Step-Judge/blob/main/LICENSE).
