@@ -17,11 +17,11 @@ Python 3.12 or later, standard library only. No secrets or settings.
 
 ## Release build (Windows)
 
-Download `step-judge.exe` from the Releases page, or build it:
+Download `Step-Judge.exe` from the Releases page, or build it:
 
     python -m venv .venv
     .venv\Scripts\python -m pip install pyinstaller==6.22.3
-    .venv\Scripts\pyinstaller --onefile --name step-judge --icon assets/step-judge.ico --add-data "assets/step-judge.ico;assets" main.py
+    .venv\Scripts\pyinstaller --onefile --name Step-Judge --icon assets/step-judge.ico --add-data "assets/step-judge.ico;assets" main.py
 
 The result is in `dist\`. It is not code-signed, so Windows SmartScreen may warn.
 
